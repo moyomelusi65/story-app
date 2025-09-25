@@ -23,6 +23,7 @@ class MyApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.teal,
         ),
+        body: HomePage(),
       ),
     );
   }
